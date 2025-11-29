@@ -1,0 +1,11 @@
+@startuml
+class User {
+  +id: UUID
+  +name: String
+}
+class Account {
+  +id: UUID
+  +owner: User
+}
+User "1" -- "*" Account
+@enduml

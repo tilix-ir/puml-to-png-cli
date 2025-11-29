@@ -1,0 +1,10 @@
+@startuml
+start
+:Init;
+if (ready?) then (yes)
+  :Run;
+else (no)
+  :Wait;
+endif
+stop
+@enduml

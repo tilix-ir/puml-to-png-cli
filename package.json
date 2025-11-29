@@ -1,0 +1,29 @@
+{
+  "name": "puml-to-png-cli",
+  "version": "0.1.0",
+  "description": "CLI to convert PlantUML (.puml/.uml) into images and keep GitHub docs up to date with one command using --source and --path.",
+  "bin": {
+    "puml-to-png": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "plantuml",
+    "puml",
+    "cli",
+    "png",
+    "svg"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
